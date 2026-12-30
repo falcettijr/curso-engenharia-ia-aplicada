@@ -1,0 +1,8 @@
+# Site gerado pelo MkDocs (mkdocs build)
+site/
+
+# Dependências e artefatos de Node (Marp, exemplos JS/TS)
+node_modules/
+
+# Sistema operacional
+.DS_Store
