@@ -13,7 +13,7 @@ theme:
   name: material
   language: pt-BR
   features:
-    - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - toc.follow
@@ -38,31 +38,41 @@ site_dir: site
 nav:
   - Início: index.md
   - "Módulo 1 — Base de IA e LLMs para quem programa":
-      - Visão do módulo: modulo-01/index.md
-      - "Aula 1 — De onde veio a IA: história e contexto": modulo-01/aula-01-historia-e-contexto-da-ia.md
-      - "Aula 2 — LLMs por dentro: transformers, embeddings e attention": modulo-01/aula-02-introducao-a-llms.md
-      - "Aula 3 — Machine Learning na web: tensores e redes neurais": modulo-01/aula-03-fundamentos-de-web-machine-learning.md
-      - "Aula 4 — Sua primeira IA do zero, em JavaScript": modulo-01/aula-04-primeira-ia-do-zero.md
-      - "Aula 5 — ML na web em projetos reais": modulo-01/aula-05-ml-na-web-projetos-reais.md
-      - "Aula 6 — Prompts que funcionam: o básico bem feito": modulo-01/aula-06-prompts-que-funcionam.md
-      - "Aula 7 — IA no editor: acelerando o trabalho de dev": modulo-01/aula-07-ia-no-editor.md
-      - "Aula 8 — MCP e automação no dia a dia: um panorama": modulo-01/aula-08-mcp-e-automacao-panorama.md
-      - "Aula 9 — Busca por significado: RAG, embeddings e o primeiro projeto": modulo-01/aula-09-rag-busca-por-significado.md
-      - "Aula 10 — Modelo aberto ou fechado? Open-source vs. proprietário": modulo-01/aula-10-modelo-aberto-ou-fechado.md
-      - "Aula 11 — Agentes em ação: um panorama da automação avançada": modulo-01/aula-11-agentes-em-acao-panorama.md
-      - "Exercícios interativos":
-          - "Aula 1 — História e contexto": modulo-01/exercicios/aula-01.md
-          - "Aula 2 — LLMs por dentro": modulo-01/exercicios/aula-02.md
-          - "Aula 3 — ML na web: fundamentos": modulo-01/exercicios/aula-03.md
-          - "Aula 4 — Primeira IA do zero": modulo-01/exercicios/aula-04.md
-          - "Aula 5 — ML na web: projetos reais": modulo-01/exercicios/aula-05.md
-          - "Aula 6 — Prompts que funcionam": modulo-01/exercicios/aula-06.md
-          - "Aula 7 — IA no editor": modulo-01/exercicios/aula-07.md
-          - "Aula 8 — MCP e automação": modulo-01/exercicios/aula-08.md
-          - "Aula 9 — RAG e busca por significado": modulo-01/exercicios/aula-09.md
-          - "Aula 10 — Modelo aberto ou fechado": modulo-01/exercicios/aula-10.md
-          - "Aula 11 — Agentes em ação": modulo-01/exercicios/aula-11.md
-      - Roteiro de estudo do Módulo 1: modulo-01/roteiro-de-estudo.md
+      - modulo-01/index.md
+      - "Aula 1 — De onde veio a IA: história e contexto":
+          - Aula: modulo-01/aula-01-historia-e-contexto-da-ia.md
+          - Exercícios: modulo-01/exercicios/aula-01.md
+      - "Aula 2 — LLMs por dentro: transformers, embeddings e attention":
+          - Aula: modulo-01/aula-02-introducao-a-llms.md
+          - Exercícios: modulo-01/exercicios/aula-02.md
+      - "Aula 3 — Machine Learning na web: tensores e redes neurais":
+          - Aula: modulo-01/aula-03-fundamentos-de-web-machine-learning.md
+          - Exercícios: modulo-01/exercicios/aula-03.md
+      - "Aula 4 — Sua primeira IA do zero, em JavaScript":
+          - Aula: modulo-01/aula-04-primeira-ia-do-zero.md
+          - Exercícios: modulo-01/exercicios/aula-04.md
+      - "Aula 5 — ML na web em projetos reais":
+          - Aula: modulo-01/aula-05-ml-na-web-projetos-reais.md
+          - Exercícios: modulo-01/exercicios/aula-05.md
+      - "Aula 6 — Prompts que funcionam: o básico bem feito":
+          - Aula: modulo-01/aula-06-prompts-que-funcionam.md
+          - Exercícios: modulo-01/exercicios/aula-06.md
+      - "Aula 7 — IA no editor: acelerando o trabalho de dev":
+          - Aula: modulo-01/aula-07-ia-no-editor.md
+          - Exercícios: modulo-01/exercicios/aula-07.md
+      - "Aula 8 — MCP e automação no dia a dia: um panorama":
+          - Aula: modulo-01/aula-08-mcp-e-automacao-panorama.md
+          - Exercícios: modulo-01/exercicios/aula-08.md
+      - "Aula 9 — Busca por significado: RAG, embeddings e o primeiro projeto":
+          - Aula: modulo-01/aula-09-rag-busca-por-significado.md
+          - Exercícios: modulo-01/exercicios/aula-09.md
+      - "Aula 10 — Modelo aberto ou fechado? Open-source vs. proprietário":
+          - Aula: modulo-01/aula-10-modelo-aberto-ou-fechado.md
+          - Exercícios: modulo-01/exercicios/aula-10.md
+      - "Aula 11 — Agentes em ação: um panorama da automação avançada":
+          - Aula: modulo-01/aula-11-agentes-em-acao-panorama.md
+          - Exercícios: modulo-01/exercicios/aula-11.md
+      - Roteiro de estudo: modulo-01/roteiro-de-estudo.md
 
 markdown_extensions:
   - admonition
