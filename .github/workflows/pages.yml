@@ -1,0 +1,61 @@
+# Publica o site do curso (MkDocs Material) no GitHub Pages.
+#
+# ATENÇÃO — repositório privado: o GitHub Pages em repositório privado
+# exige um plano compatível (ex.: GitHub Pro/Team/Enterprise, conforme as
+# regras vigentes do GitHub). Num plano sem esse suporte, este workflow
+# falha na etapa de deploy ou o Pages nem pode ser ativado. Nesse caso:
+# ou o repositório vira público, ou o site é publicado por outro caminho.
+# Confirme o plano antes de contar com o site no ar.
+#
+# Pré-requisito manual (uma vez): em Settings > Pages do repositório,
+# selecionar "GitHub Actions" como fonte de publicação.
+name: Publicar site no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Uma publicação por vez; cancela a anterior se chegar push novo.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Gerar o site
+        run: mkdocs build --strict
+
+      - name: Enviar artefato do Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
