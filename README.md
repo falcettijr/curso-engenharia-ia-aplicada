@@ -13,6 +13,8 @@ JavaScript/TypeScript, exercícios, glossário e flashcards — e não em
 resumos de tópicos. O conteúdo das aulas é original, escrito a partir dos
 tópicos da ementa.
 
+**Site do curso:** https://falcettijr.github.io/curso-engenharia-ia-aplicada/
+
 ## Status honesto: Módulo 1 completo
 
 Produção um módulo por vez, com estudo e revisão entre eles. O que existe hoje:
