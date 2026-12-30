@@ -7,8 +7,7 @@ site_description: >-
   agentes, RAG, arquitetura, fine-tuning, segurança e um Micro-SaaS de
   capstone. Módulo 1 completo (11 aulas); demais módulos em produção um a um.
 site_author: Sergio
-# site_url: defina quando o GitHub Pages estiver ativo
-# (ex.: https://<usuario>.github.io/<repositorio>/)
+site_url: https://falcettijr.github.io/curso-engenharia-ia-aplicada/
 
 theme:
   name: material
