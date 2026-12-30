@@ -12,8 +12,8 @@ módulo em cerca de um mês sem atropelar o resto da vida.
 2. **Rode o exemplo** em `exemplos/modulo-01/aula-NN/` antes de ler o
    código inteiro: veja a saída, depois leia ligando código e conceito.
    Mude um número e rode de novo.
-3. **Faça os exercícios interativos** da aula (menu "Exercícios
-   interativos" aqui no site): responda no formulário, que salva no seu
+3. **Faça os exercícios interativos** da aula (no menu lateral,
+   dentro da aula, item "Exercícios"): responda no formulário, que salva no seu
    navegador, e só depois abra o gabarito recolhido e marque como foi.
    Errou ou travou? Anote o que faltou.
 4. **Revise pelos slides** em `slides/modulo-01/` no dia seguinte
