@@ -50,6 +50,18 @@ nav:
       - "Aula 9 — Busca por significado: RAG, embeddings e o primeiro projeto": modulo-01/aula-09-rag-busca-por-significado.md
       - "Aula 10 — Modelo aberto ou fechado? Open-source vs. proprietário": modulo-01/aula-10-modelo-aberto-ou-fechado.md
       - "Aula 11 — Agentes em ação: um panorama da automação avançada": modulo-01/aula-11-agentes-em-acao-panorama.md
+      - "Exercícios interativos":
+          - "Aula 1 — História e contexto": modulo-01/exercicios/aula-01.md
+          - "Aula 2 — LLMs por dentro": modulo-01/exercicios/aula-02.md
+          - "Aula 3 — ML na web: fundamentos": modulo-01/exercicios/aula-03.md
+          - "Aula 4 — Primeira IA do zero": modulo-01/exercicios/aula-04.md
+          - "Aula 5 — ML na web: projetos reais": modulo-01/exercicios/aula-05.md
+          - "Aula 6 — Prompts que funcionam": modulo-01/exercicios/aula-06.md
+          - "Aula 7 — IA no editor": modulo-01/exercicios/aula-07.md
+          - "Aula 8 — MCP e automação": modulo-01/exercicios/aula-08.md
+          - "Aula 9 — RAG e busca por significado": modulo-01/exercicios/aula-09.md
+          - "Aula 10 — Modelo aberto ou fechado": modulo-01/exercicios/aula-10.md
+          - "Aula 11 — Agentes em ação": modulo-01/exercicios/aula-11.md
       - Roteiro de estudo do Módulo 1: modulo-01/roteiro-de-estudo.md
 
 markdown_extensions:
@@ -77,3 +89,9 @@ markdown_extensions:
 plugins:
   - search:
       lang: pt
+
+extra_css:
+  - assets/exercicios.css
+
+extra_javascript:
+  - assets/exercicios.js
