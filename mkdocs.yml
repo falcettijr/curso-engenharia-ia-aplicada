@@ -1,0 +1,80 @@
+# Site do curso — MkDocs Material (pt-BR).
+# A navegação cresce módulo a módulo, conforme as aulas são concluídas
+# (status no ementa.md). Não adicione aula à navegação antes de ela existir.
+site_name: Engenharia de IA Aplicada
+site_description: >-
+  Curso online em pt-BR para desenvolvedores: LLMs, APIs generativas, MCP,
+  agentes, RAG, arquitetura, fine-tuning, segurança e um Micro-SaaS de
+  capstone. Módulo 1 completo (11 aulas); demais módulos em produção um a um.
+site_author: Sergio
+# site_url: defina quando o GitHub Pages estiver ativo
+# (ex.: https://<usuario>.github.io/<repositorio>/)
+
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+
+docs_dir: docs
+site_dir: site
+
+nav:
+  - Início: index.md
+  - "Módulo 1 — Base de IA e LLMs para quem programa":
+      - Visão do módulo: modulo-01/index.md
+      - "Aula 1 — De onde veio a IA: história e contexto": modulo-01/aula-01-historia-e-contexto-da-ia.md
+      - "Aula 2 — LLMs por dentro: transformers, embeddings e attention": modulo-01/aula-02-introducao-a-llms.md
+      - "Aula 3 — Machine Learning na web: tensores e redes neurais": modulo-01/aula-03-fundamentos-de-web-machine-learning.md
+      - "Aula 4 — Sua primeira IA do zero, em JavaScript": modulo-01/aula-04-primeira-ia-do-zero.md
+      - "Aula 5 — ML na web em projetos reais": modulo-01/aula-05-ml-na-web-projetos-reais.md
+      - "Aula 6 — Prompts que funcionam: o básico bem feito": modulo-01/aula-06-prompts-que-funcionam.md
+      - "Aula 7 — IA no editor: acelerando o trabalho de dev": modulo-01/aula-07-ia-no-editor.md
+      - "Aula 8 — MCP e automação no dia a dia: um panorama": modulo-01/aula-08-mcp-e-automacao-panorama.md
+      - "Aula 9 — Busca por significado: RAG, embeddings e o primeiro projeto": modulo-01/aula-09-rag-busca-por-significado.md
+      - "Aula 10 — Modelo aberto ou fechado? Open-source vs. proprietário": modulo-01/aula-10-modelo-aberto-ou-fechado.md
+      - "Aula 11 — Agentes em ação: um panorama da automação avançada": modulo-01/aula-11-agentes-em-acao-panorama.md
+      - Roteiro de estudo do Módulo 1: modulo-01/roteiro-de-estudo.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search:
+      lang: pt
