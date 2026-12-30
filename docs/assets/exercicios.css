@@ -1,0 +1,83 @@
+/* Exercícios interativos — segue o tema (claro/escuro) do Material. */
+
+.exercicios-painel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 0.8rem;
+  margin: 1rem 0;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+}
+
+.exercicios-progresso {
+  font-weight: 600;
+}
+
+.exercicios-acoes button {
+  margin-left: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.exercicios-acoes button:hover {
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color);
+}
+
+.exercicio-form {
+  margin: 0.8rem 0 1.2rem;
+}
+
+.exercicio-rotulo {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.exercicio-resposta {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+  resize: vertical;
+}
+
+.exercicio-resposta:focus {
+  outline: none;
+  border-color: var(--md-accent-fg-color);
+}
+
+.exercicio-autoavaliacao {
+  border: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+}
+
+.exercicio-autoavaliacao legend {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.exercicio-autoavaliacao label {
+  display: inline-block;
+  margin-right: 1.2rem;
+  cursor: pointer;
+}
+
+.exercicio-autoavaliacao input[type="radio"] {
+  margin-right: 0.3rem;
+  accent-color: var(--md-accent-fg-color);
+}
